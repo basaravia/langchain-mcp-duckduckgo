@@ -4,7 +4,7 @@ Servidor MCP remoto con herramienta de búsqueda DuckDuckGo.
 Transporte: streamable-http (MCP estándar para servidores remotos)
 
 Iniciar: python mcp_server.py
-Endpoint: http://localhost:8000/mcp
+Endpoint: http://localhost:8008/mcp
 """
 
 from fastmcp import FastMCP
@@ -38,4 +38,4 @@ def search(query: str, max_results: int = 5) -> str:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="streamable-http", host="0.0.0.0", port=8000)
+    mcp.run(transport="streamable-http", host="0.0.0.0", port=8008)
