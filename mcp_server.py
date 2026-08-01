@@ -7,10 +7,10 @@ Iniciar: python mcp_server.py
 Endpoint: http://localhost:8000/mcp
 """
 
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 from ddgs import DDGS
 
-mcp = FastMCP("duckduckgo-search", host="0.0.0.0", port=8000)
+mcp = FastMCP("duckduckgo-search")
 
 
 @mcp.tool()
@@ -38,4 +38,4 @@ def search(query: str, max_results: int = 5) -> str:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="streamable-http")
+    mcp.run(transport="streamable-http", host="0.0.0.0", port=8000)
